@@ -2,7 +2,7 @@
 
 Benchmark instances and best solutions of the Multi-Profit Orienteering Problem (MPOP) reported in
 
-> F. Hammami. Dynamic programming for exact time-slot scheduling within heuristic routing: A matheuristic for the
+> Hammami, F. (2027). Dynamic programming for exact time-slot scheduling within heuristic routing: A matheuristic for the
 > multi-profit orienteering problem. *European Journal of Operational Research*.
 
 The repository contains the 98 MPOP benchmark instances and, for each of them, the best solution found by the method of
@@ -59,5 +59,5 @@ route, vertex identifier, visit time, time slot (1, 2 or 3) and collected profit
 ## References
 
 - Kim, H., Kim, B.I., Noh, D. (2020). The multi-profit orienteering problem. *Computers & Industrial Engineering*, 149, 106808.
-- Hammami, F. Dynamic programming for exact time-slot scheduling within heuristic routing: A matheuristic for the
+- Hammami, F. (2027). Dynamic programming for exact time-slot scheduling within heuristic routing: A matheuristic for the
   multi-profit orienteering problem. *European Journal of Operational Research*.
